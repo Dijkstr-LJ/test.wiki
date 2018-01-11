@@ -14,4 +14,15 @@
 
 如果是npm install -save 某个包，这个不但会下载这个包，还会在package.json里记录下来，那么你把代码共享给别人的时候，别人就能通过package.json了解你这个项目用了什么包，并通过npm install自动安装
 
+3、NPM的步骤中，需要手动新增npmrc文件，然后 配置regster
+ 镜像使用方法（三种办法任意一种都能解决问题，建议使用第三种，将配置写死，下次用的时候配置还在）:
+
+1.通过config命令
+  npm config set registry http://registry.cnpmjs.org
+npm info underscore （如果上面配置正确这个命令会有字符串response）
+2.命令行指定
+npm --registry http://registry.cnpmjs.org info underscore
+3.编辑 ~/.npmrc 加入下面内容
+registry = http://registry.cnpmjs.org
+
 
