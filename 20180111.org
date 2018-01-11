@@ -1,2 +1,17 @@
-* apt 也有自己的代理配置选项,在etc/apt目录下;
+1、apt 也有自己的代理配置选项,在etc/apt目录下;
+2、npm install 的作用
+一般你的项目文件夹里会有一个package.json，npm install的时候 npm 就会到里面去找需要的函数库，也就是依赖。
+例如package.json里有一段
+
+"dependencies": {
+    "express": "^4.15.4",
+    "body-parser": "^1.17.2"
+},
+
+那么npm install的时候 npm 就会去下载这两个东西。
+
+而npm install 某个包这个是不同的，这个是指定了下载某个包，它就不会去package.json里面找，而是直接下载下来。
+
+如果是npm install -save 某个包，这个不但会下载这个包，还会在package.json里记录下来，那么你把代码共享给别人的时候，别人就能通过package.json了解你这个项目用了什么包，并通过npm install自动安装
+
 
